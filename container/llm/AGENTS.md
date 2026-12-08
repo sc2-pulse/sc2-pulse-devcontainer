@@ -78,7 +78,7 @@ When adding, removing, or renaming browser scripts, check both templates/layout/
 
 ### Testing
 * Key test config classes: `AllTestConfig`, `DatabaseTestConfig`, `TestContainersCommonConfig`.
-* E2e tests are the most important tests, usually involving DB state preparation + `MockMvc` calls. Test main execution paths and main error paths of a feature with e2e tests if it involves DB or network layers.
+* E2e tests are the most important tests, usually involving DB state preparation + `MockMvc` calls. Test main execution paths and main error paths of a feature with e2e tests if it involves DB or network layers. Test against `MockMvc` responses when applicable, test against persistence layer otherwise.
 * Reuse the nearest/similar existing test’s configuration and database lifecycle annotations.
 * For simple readonly API cases, prefer `model/dao/StandardAPIReadonlyIT`.
 * For readonly persistence cases, inspect `model/dao/StandardDataReadonlyIT`.
