@@ -11,6 +11,7 @@ If it's impossible to follow instructions in **THIS** section due to any reason,
 ### Misc
 * Don't change config/build files such as pom.xml, application.properties, package.json, lockfiles etc. Suggest a change diff to a human instead and wait for confirmation.
 * Don't download any files directly. Downloads triggered by other tools such as maven is ok.
+* Except for the src working dir, your container doesn't share the filesystem with the devcontainer. Redirect `devcontainer-exec` output instead of using path args when applicable.
 
 ## Overview
 SC2 Pulse is a maven Spring Boot 3 ranked ladder tracker for StarCraft 2.
