@@ -61,6 +61,7 @@ Optional psql parameters examples
 * For JPA repositories, use Spring Data interfaces. Add custom code via intefaces: interface(e.g. `UserRepositoryCustom`), impl(e.g. `UserRepositoryCustomImpl`), main JPA repository extends the custom interface.
 * Use `Objects.equals` or guard clauses instead of Yoda conditions when dealing with nullable vars.
 * Prefer clear and precise naming, be verbose if needed, avoid ambiguous naming, short names in local scope is fine. E.g. `days` is ambiguous, `delayInDays` in good.
+* Use ConversionService for conversion to numeric ids in persistence layer.
 
 #### Backend code style
 * 4 spaces indentation
